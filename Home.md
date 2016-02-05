@@ -230,7 +230,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     *https://public.etherpad-mozilla.org/p/mozqabd-testday-11122015
 
 
-    *January 15
+    *January 05
 Firefox 45.0 Developer Edition Testday - Friday, January 15th, 2016
 https://public.etherpad-mozilla.org/p/bangladesh.testday-15012016
 
