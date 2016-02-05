@@ -1,2 +1,2 @@
-Welcome to the Activity-Documentation wiki!
+# Welcome to the **Activity-Documentation wiki**!
 
