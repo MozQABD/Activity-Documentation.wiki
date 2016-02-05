@@ -1,6 +1,6 @@
 
                       
-============ Mozilla QA Bangladsh - The journey ===============
+         ============ Mozilla QA Bangladsh - The journey ===============
 
 ![Mozilla QA Bangladesh](http://i.imgur.com/tCl2oVV.jpg)
 
