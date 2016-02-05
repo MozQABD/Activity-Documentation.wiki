@@ -1,7 +1,8 @@
-          [Mozilla QA Bangladesh](http://i.imgur.com/tCl2oVV.jpg)
+
                       
 ============ Mozilla QA Bangladsh - The journey ===============
 
+![Mozilla QA Bangladesh](http://i.imgur.com/tCl2oVV.jpg)
 
    * March 20 -21, 2015
      * QA Marathon Dhaka - https://reps.mozilla.org/e/qa-marathon-dhaka/
