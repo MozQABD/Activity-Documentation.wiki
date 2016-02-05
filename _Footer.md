@@ -1,1 +1,1 @@
-Mozilla QA Bangladesh
+Mozilla QA Bangladesh © 2016
