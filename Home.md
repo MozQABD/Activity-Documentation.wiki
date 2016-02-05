@@ -1,5 +1,6 @@
           [Mozilla QA Bangladesh](http://i.imgur.com/tCl2oVV.jpg)
-                      ============ Mozilla QA Bangladsh - The journey ===============
+                      
+============ Mozilla QA Bangladsh - The journey ===============
 
 
    * March 20 -21, 2015
