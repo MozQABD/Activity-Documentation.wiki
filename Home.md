@@ -12,3 +12,6 @@
     https://public.etherpad-mozilla.org/p/bangladesh.testday-190615
 
      
+
+**10 July, 2015**
+1. Firefox 40.0 Beta 3 Testday: https://public.etherpad-mozilla.org/p/bangladesh.testday-100715
