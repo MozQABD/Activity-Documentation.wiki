@@ -1,4 +1,5 @@
-                         ### Mozilla QA Bangladsh - The journey
+           ============ Mozilla QA Bangladsh - The journey ===============
+
 
    * March 20 -21, 2015
      * QA Marathon Dhaka - https://reps.mozilla.org/e/qa-marathon-dhaka/
@@ -229,5 +230,29 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     *https://public.etherpad-mozilla.org/p/mozqabd-testday-11122015
 
 
-    *January 
+    *January 15
+Firefox 45.0 Developer Edition Testday - Friday, January 15th, 2016
+https://public.etherpad-mozilla.org/p/bangladesh.testday-15012016
+
+    *January 22
+
+Firefox 45.0 Developer Edition Testday - Friday, January 22th, 2016
+https://public.etherpad-mozilla.org/p/bangladesh.testday-22012016
+
+    *February 05
+Firefox 45 Beta 3 Testday - Friday, February 5th, 2016
+https://public.etherpad-mozilla.org/p/bangladesh.testday-20160205
+
+
+
+
+
+
+
+
+
+
+
+
+
 
