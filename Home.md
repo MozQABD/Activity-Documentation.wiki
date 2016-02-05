@@ -1,18 +1,234 @@
-*May - 2015
+           ============ Mozilla QA Bangladsh - The journey ===============
 
- 1.Firefox 38.0 Beta 9 Testday-
-    https://public.etherpad-mozilla.org/p/bangladesh.testday01052015
- 2.38.0.5 beta 3 build
-    https://public.etherpad-mozilla.org/p/bangladesh.testday-220515  
 
-*June - 2015
-  1.39 Beta 3 TESTDAY
-    https://public.etherpad-mozilla.org/p/bangladesh.testday-05062015
-  2.Firefox 39.0 Beta 7 Testday
-    https://public.etherpad-mozilla.org/p/bangladesh.testday-190615
+   * March 20 -21, 2015
+     * QA Marathon Dhaka - https://reps.mozilla.org/e/qa-marathon-dhaka/
+The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka - which was a 2 day long event where we trained people with various ways of contribution including Firefox Desktop QA, Firefox Mobile QA and Firefox OS QA! The good thing is , in this event Rebecca billings, Stephen Donner, Ioana Chioren and Alexandra Lucinet took some online session to inspire the participants!
+     * Events Schedule - https://bangladesh.etherpad.mozilla.org/QA-Marathon-Dhaka
+     * People joined this event : 65
+       * Participants tested HTML5 Player support on Firefox where they played with YouTube!
+         * https://bangladesh.etherpad.mozilla.org/qa-Marathon-Dhaka-participants
+       * Participants tested Add Ons with e10s mode and non e10s mode to check if the add ons were e10s compatible or not!
+         *https://public.etherpad-mozilla.org/p/bangladesh.224
+       * Participants learn about Bug Triage and some people did Bug Triage!
+         * https://bangladesh.etherpad.mozilla.org/QA-Marathon-BugAssignment
 
-     
 
-**10 July, 2015**
+   * March 23, 2015
+     * Bug Triage Day (Online)
+     * In QA Marathon Dhaka, we invited people for our upcoming Bug Triage Day! It was the first online event, that we hosted!
+       *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-triage-230315
+         * 8 people Opted in to participate
+         * 10 Bugs Triaged
 
-1. Firefox 40.0 Beta 3 Testday: https://public.etherpad-mozilla.org/p/bangladesh.testday-100715
+
+
+   * March 25, 2015
+     * Bug Verification Day (Online)
+     * This was our first Bug Verification event where we verified the fix of bugs Firefox!
+       *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-verification-250315
+         * 6 People Opted In to participate
+         * 4 Bugs verified
+
+
+   * March 28, 2015
+     * Firefox Nightly 64 bit (39.0a1) Test Day
+     * A few days before, 64 bit of Firefox Developer Edition was launched! For making it more better, we hosted Firefox Nightly 64 Bit Feature testing Test day!
+       *https://public.etherpad-mozilla.org/p/bangladesh.nightly64bit-testing
+       * 8 People Opted in to participate
+       * Everyone tested all the heavy wight site with 64 bit Nightly
+
+   * April 10, 2015
+     * Firefox 38.0 Beta 3  Testday!
+     *https://public.etherpad-mozilla.org/p/bangladesh.testday-10042015
+     * 4 People Opted in to participate
+
+   * April 24, 2015
+     * Firefox 38.0 Beta 6 Testday
+     *https://public.etherpad-mozilla.org/p/bangladesh.testday-230415
+     * 6 People Opted in to participate
+
+   * May 1, 2015
+     * Firefox 38.0 Beta 9 Testday
+     *https://public.etherpad-mozilla.org/p/bangladesh.testday01052015
+     * 3 People Opted in to participate
+
+   *  May 15, 2015
+     * Mozilla QA Bangladesh: Contributor Mentoring Day
+     *https://public.etherpad-mozilla.org/p/bangladesh.qa-contributor-mentoring-day-chat-pad
+
+
+   * May 20, 2015
+     * Firefox 38.0.5 beta 3 TestDay
+     *https://public.etherpad-mozilla.org/p/bangladesh.testday-220515
+     * 4 People Opted in to participate
+
+   * May 22, 2015
+     * QA Train The Trainer
+     *https://public.etherpad-mozilla.org/p/bangladesh.qa-hack-week
+     * 
+     * 
+
+   * May 27, 2015
+     * Bug Verification Day
+     *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-june
+
+   * June 2
+     * QA Contributor Mentoring Day @ EWU https://www.facebook.com/photo.php?fbid=929801887066642&set=gm.794083540698881&type=1&theater
+
+   * June 5 
+     * Firefox 39 Beta 3 Testday
+     *https://public.etherpad-mozilla.org/p/bangladesh.testday-05062015
+     * 4 People Opted in to participate
+
+   * June 14 
+     * QA Community Call https://www.facebook.com/photo.php?fbid=10205847133689575&set=gm.800863370020898&type=1&theater
+
+   * June 19 
+     *  Firefox 39.0 Beta 7 Testday:
+     *https://public.etherpad-mozilla.org/p/bangladesh.testday-190615
+     * 14 People Opted in to participate
+
+   * June 22 
+     * QA Meeting https://www.facebook.com/photo.php?fbid=10206059753725982&set=gm.805353966238505&type=1&theater
+
+   * June 22 
+     * Online meeting https://www.facebook.com/photo.php?fbid=10205912574605557&set=a.1132325280384.20956.1594846151&type=1&theater
+
+   * June 24
+     * linux feature test OMTC feature testing on latest 40.0a2 https://docs.google.com/spreadsheets/d/1oe4RaC3lQv-IHpf8oioBV_fejDjOlFM4jfQqHRgPwgY/edit#gid=0
+
+   * June 26
+     * Firefox 39.0 RC TESTDAY
+     * https://public.etherpad-mozilla.org/p/bangladesh.testday-260615
+     * 13 People Opted in to participate
+
+   * June 26
+     * QA Community Call: https://public.etherpad-mozilla.org/p/bangladesh.qa-community-call
+
+   * June 30
+     * Bug Verification Day:https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-july
+   * জুলাই ৮
+     * Bug Verification Day:https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-july
+
+   * July 10:
+     * Firefox 40.0 Beta 3 Testday
+     * Test day:https://public.etherpad-mozilla.org/p/bangladesh.testday-100715
+     * 14 People Opted in to participate
+
+   * July 24:
+     * Firefox 40.0 Beta 7 Testday
+     * Testday: https://public.etherpad-mozilla.org/p/bangladesh.testday-240715
+     * 15 People Opted in to participate
+
+   * July 30:
+     *  OMTC feature testing on 40 beta 8
+     *https://public.etherpad-mozilla.org/p/OMTCCommunityTesting
+     * 3 People Opted in to participate
+
+   * July 31:
+     * Firefox 41.0 Aurora (Developer Edition) Testday
+     * Test Day:https://public.etherpad-mozilla.org/p/bangladesh.testday-310715
+     * 15 People Opted in to participate
+
+   * August 1:
+     *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-august
+
+   * August 11:
+     * Firefox for Android Testday
+     * Test Day:https://public.etherpad-mozilla.org/p/bangladesh.firefox-for-android-testday
+     * 9 People Opted in to participate
+
+   * August 21:
+     * Firefox 41.0 Beta 3 Testday
+     * Test Day:https://public.etherpad-mozilla.org/p/bangladesh.testday-210815
+     * 10 People Opted in to participate
+
+   * September 01:
+     *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-september
+
+   * September 04:
+     * Firefox 41.0 Beta 7 Testday
+     * Test Day: https://public.etherpad-mozilla.org/p/bangladesh.testday-040915
+     * 04 People Opted in to participate
+
+   * September 11:
+     * Firefox 42.0 Aurora (Developer Edition) Testday 
+     *https://public.etherpad-mozilla.org/p/bangladesh.testday-110915
+     * 11 People Opted in to participate
+
+   * October 02:
+     * Firefox 42 Beta 3 Testday
+     *https://public.etherpad-mozilla.org/p/bangladesh.testday-021015
+     * 15 People Opted in to participate
+     * 26 bugs were verified, 7 bugs were triaged
+
+    * October 01:
+
+    *https://public.etherpad-mozilla.org/p/qa-bug-month-october
+
+
+    *October 02:
+
+    *Firefox 42 Beta 3 Testday
+
+    *https://old.etherpad-mozilla.org/testday-20151002
+
+
+
+
+    *October 16:
+
+    *Firefox 42.0 Beta 7 Testday
+
+    *https://public.etherpad-mozilla.org/p/mozqabd-testday-16102015
+
+
+
+    *October 30:
+
+    *Firefox 43.0 Aurora (Developer Edition) Testday
+
+    *https://public.etherpad-mozilla.org/p/mozqabd-testday-30102015
+
+
+    *November 01:
+
+    *https://public.etherpad-mozilla.org/p/qa-bug-month-november
+
+
+    *November 13:
+
+    * Firefox 43 Beta 3 Testday
+
+    https://public.etherpad-mozilla.org/p/mozqabd-testday-13112015
+
+
+    *November 27:
+
+    *Firefox 43 Beta 7 Testday
+
+    *https://public.etherpad-mozilla.org/p/mozqabd-testday-27112015
+
+
+    *December 01:
+
+    *https://public.etherpad-mozilla.org/p/qa-bug-month-december
+
+
+    *December 07:
+
+    *Bug Triage
+
+    *https://public.etherpad-mozilla.org/p/qa-bug-triage-december
+
+
+    *December 11:
+
+    Firefox 44.0 Aurora (Developer Edition) Testday
+
+    *https://public.etherpad-mozilla.org/p/mozqabd-testday-11122015
+
+
+    *January 
+
