@@ -209,6 +209,10 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
 
                             =============== 2016 ===============
 
+   * January 06
+    * Bug Day 
+    * https://public.etherpad-mozilla.org/p/qa-bug-triage-january16
+
    * January 08
     * Firefox 44 Beta 7 Testday - Friday, January 08th, 2016
     * https://public.etherpad-mozilla.org/p/mozqabd.testday-20160108
