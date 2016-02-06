@@ -160,100 +160,66 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
      *https://public.etherpad-mozilla.org/p/bangladesh.testday-110915
      * 11 People Opted in to participate
 
+   * October 01:
+     * https://public.etherpad-mozilla.org/p/qa-bug-month-october
+   
    * October 02:
      * Firefox 42 Beta 3 Testday
      *https://public.etherpad-mozilla.org/p/bangladesh.testday-021015
      * 15 People Opted in to participate
      * 26 bugs were verified, 7 bugs were triaged
 
-    * October 01:
-
-    *https://public.etherpad-mozilla.org/p/qa-bug-month-october
-
-
-    *October 02:
-
-    *Firefox 42 Beta 3 Testday
-
-    *https://old.etherpad-mozilla.org/testday-20151002
+   * October 02:
+    * Firefox 42 Beta 3 Testday
+    * https://old.etherpad-mozilla.org/testday-20151002
 
 
+   * October 16:
+    * Firefox 42.0 Beta 7 Testday
+    * https://public.etherpad-mozilla.org/p/mozqabd-testday-16102015
 
 
-    *October 16:
+   * October 30:
+    * Firefox 43.0 Aurora (Developer Edition) Testday
+    * https://public.etherpad-mozilla.org/p/mozqabd-testday-30102015
 
-    *Firefox 42.0 Beta 7 Testday
+   * November 01:
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-november
 
-    *https://public.etherpad-mozilla.org/p/mozqabd-testday-16102015
-
-
-
-    *October 30:
-
-    *Firefox 43.0 Aurora (Developer Edition) Testday
-
-    *https://public.etherpad-mozilla.org/p/mozqabd-testday-30102015
-
-
-    *November 01:
-
-    *https://public.etherpad-mozilla.org/p/qa-bug-month-november
-
-
-    *November 13:
-
+   * November 13:
     * Firefox 43 Beta 3 Testday
-
-    https://public.etherpad-mozilla.org/p/mozqabd-testday-13112015
-
-
-    *November 27:
-
-    *Firefox 43 Beta 7 Testday
-
-    *https://public.etherpad-mozilla.org/p/mozqabd-testday-27112015
+    * https://public.etherpad-mozilla.org/p/mozqabd-testday-13112015
 
 
-    *December 01:
+   * November 27:
+    * Firefox 43 Beta 7 Testday
+    * https://public.etherpad-mozilla.org/p/mozqabd-testday-27112015
 
-    *https://public.etherpad-mozilla.org/p/qa-bug-month-december
+   * December 01:
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-december
 
+   * December 07:
+    * Bug Triage
+    * https://public.etherpad-mozilla.org/p/qa-bug-triage-december
 
-    *December 07:
-
-    *Bug Triage
-
-    *https://public.etherpad-mozilla.org/p/qa-bug-triage-december
-
-
-    *December 11:
-
-    Firefox 44.0 Aurora (Developer Edition) Testday
-
-    *https://public.etherpad-mozilla.org/p/mozqabd-testday-11122015
-
-                            =========== 2016 ==========
-    *January 05
-
-Firefox 45.0 Developer Edition Testday - Friday, January 15th, 2016
-https://public.etherpad-mozilla.org/p/bangladesh.testday-15012016
-
-    *January 22
-
-Firefox 45.0 Developer Edition Testday - Friday, January 22th, 2016
-https://public.etherpad-mozilla.org/p/bangladesh.testday-22012016
-
-    *February 05
-Firefox 45 Beta 3 Testday - Friday, February 5th, 2016
-https://public.etherpad-mozilla.org/p/bangladesh.testday-20160205
+   * December 11:
+    * Firefox 44.0 Aurora (Developer Edition) Testday
+    * https://public.etherpad-mozilla.org/p/mozqabd-testday-11122015
 
 
+                            =============== 2016 ===============
 
+   * January 05
+    * Firefox 45.0 Developer Edition Testday - Friday, January 15th, 2016
+    * https://public.etherpad-mozilla.org/p/bangladesh.testday-15012016
 
+   * January 22
+    * Firefox 45.0 Developer Edition Testday - Friday, January 22th, 2016
+    * https://public.etherpad-mozilla.org/p/bangladesh.testday-22012016
 
-
-
-
+   * February 05
+    * Firefox 45 Beta 3 Testday - Friday, February 5th, 2016
+    * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160205
 
 
 
