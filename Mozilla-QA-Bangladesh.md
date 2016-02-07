@@ -159,9 +159,6 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
      * Firefox 42.0 Aurora (Developer Edition) Testday 
      *https://public.etherpad-mozilla.org/p/bangladesh.testday-110915
      * 11 People Opted in to participate
-
-   * October 01:
-     * https://public.etherpad-mozilla.org/p/qa-bug-month-october
    
    * October 02:
      * Firefox 42 Beta 3 Testday
@@ -173,11 +170,25 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     * Firefox 42 Beta 3 Testday
     * https://old.etherpad-mozilla.org/testday-20151002
 
+   * October 07:
+     * Bug Verification Day
+     * https://public.etherpad-mozilla.org/p/qa-bug-month-october
+
+   * October 14:
+     * Bug Verification Day
+     * https://public.etherpad-mozilla.org/p/qa-bug-month-october
 
    * October 16:
     * Firefox 42.0 Beta 7 Testday
     * https://public.etherpad-mozilla.org/p/mozqabd-testday-16102015
 
+   * October 21:
+     * Bug Verification Day
+     * https://public.etherpad-mozilla.org/p/qa-bug-month-october
+
+   * October 28:
+     * Bug Verification Day
+     * https://public.etherpad-mozilla.org/p/qa-bug-month-october
 
    * October 30:
     * Firefox 43.0 Aurora (Developer Edition) Testday
