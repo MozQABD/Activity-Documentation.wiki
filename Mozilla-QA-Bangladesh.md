@@ -222,6 +222,21 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     * Firefox 44.0 Aurora (Developer Edition) Testday
     * https://public.etherpad-mozilla.org/p/mozqabd-testday-11122015
 
+   * December 14:
+    * Bug Triage
+    * https://public.etherpad-mozilla.org/p/qa-bug-triage-december
+
+   * December 21:
+    * Bug Triage
+    * https://public.etherpad-mozilla.org/p/qa-bug-triage-december
+
+   * December 28:
+    * Bug Triage
+    * https://public.etherpad-mozilla.org/p/qa-bug-triage-december
+
+
+
+
 
                             =============== 2016 ===============
 
