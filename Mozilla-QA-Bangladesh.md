@@ -7,7 +7,7 @@
    * March 20 -21, 2015
      * QA Marathon Dhaka - https://reps.mozilla.org/e/qa-marathon-dhaka/
 The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka - which was a 2 day long event where we trained people with various ways of contribution including Firefox Desktop QA, Firefox Mobile QA and Firefox OS QA! The good thing is , in this event Rebecca billings, Stephen Donner, Ioana Chioren and Alexandra Lucinet took some online session to inspire the participants!
-     * Events Schedule - https://bangladesh.etherpad.mozilla.org/QA-Marathon-Dhaka
+     * Events Schedule - https://old.etherpad.mozilla.org/QA-Marathon-Dhaka
      * People joined this event : 65
        * Participants tested HTML5 Player support on Firefox where they played with YouTube!
          * https://bangladesh.etherpad.mozilla.org/qa-Marathon-Dhaka-participants
@@ -75,6 +75,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
    * May 27, 2015
      * Bug Verification Day
      *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-june
+     *Need to find the real pad
 
    * June 2
      * QA Contributor Mentoring Day @ EWU https://www.facebook.com/photo.php?fbid=929801887066642&set=gm.794083540698881&type=1&theater
