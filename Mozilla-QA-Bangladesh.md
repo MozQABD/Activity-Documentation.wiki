@@ -315,5 +315,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     * Firefox 45 Beta 7 Testday - Friday, February 19th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.19022016
 
-
+   * February 24:
+    * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-february16
 
