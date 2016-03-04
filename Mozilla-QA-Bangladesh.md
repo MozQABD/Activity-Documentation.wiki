@@ -325,5 +325,5 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
 
    * March 04:
     * Firefox 46.0 Developer Edition Testday - Friday, March 04th, 2016
-    * https://public.etherpad-mozilla.org/p/bangladesh.04032016
+    * https://public.etherpad-mozilla.org/p/bangladesh.testday-04032016
 
