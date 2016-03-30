@@ -346,3 +346,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
    * March 25:
     * Firefox 47.0a2 Developer Edition  Testday - Friday, March 25th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-25032016
+
+   * March 30:
+    * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-march16
