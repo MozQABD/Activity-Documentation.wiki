@@ -69,8 +69,8 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
    * May 22, 2015
      * QA Train The Trainer
      *https://public.etherpad-mozilla.org/p/bangladesh.qa-hack-week
-     * 
-     * 
+    
+   
 
    * May 27, 2015
      * Bug Verification Day
@@ -363,9 +363,17 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-april16
 
+   * April 15:
+    * Firefox 47.0 Developer Edition Testday - Friday, April 15th, 2016
+    * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160415
+
    * April 20:
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-april16
+
+   * April 22:
+    * Firefox 48 Nightly Testday - Friday, April 22th, 2016
+    * https://public.etherpad-mozilla.org/p/bangladesh.testday-22042016
 
    * April 27:
     * Bug Verification Day
