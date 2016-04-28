@@ -136,6 +136,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
      * 15 People Opted in to participate
 
    * August 1:
+     *Bug Verification Day
      *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-august
 
    * August 11:
@@ -149,6 +150,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
      * 10 People Opted in to participate
 
    * September 01:
+     *Bug Verification Day
      *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-september
 
    * September 04:
