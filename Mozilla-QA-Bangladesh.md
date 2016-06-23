@@ -384,6 +384,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
 
    * May 04:
     * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-may16
 
    * May 06:
     * Firefox 47 Beta 3 Testday - Friday, May 6th, 2016
@@ -391,18 +392,22 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
 
    * May 11:
     * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-may16
 
 
    * May 18:
     * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-may16
 
 
    * May 25:
     * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-may16
 
 
    * June 01:
     * Bug Verification Day
+
 
    * June 08:
     * Bug Verification Day
