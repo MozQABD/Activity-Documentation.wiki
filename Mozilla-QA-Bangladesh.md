@@ -430,4 +430,4 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
 
    * June 24:
     * Firefox 48 Beta 3 Testday, - Friday, June 24th, 2016
-    * link will be updated soon..
+    * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160624
