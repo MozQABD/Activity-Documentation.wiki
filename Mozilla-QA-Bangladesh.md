@@ -77,191 +77,188 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
      *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-june
      *Need to find the real pad
 
-   * June 2
+   * June 2, 2015
      * QA Contributor Mentoring Day @ EWU https://www.facebook.com/photo.php?fbid=929801887066642&set=gm.794083540698881&type=1&theater
 
-   * June 5 
+   * June 5, 2015
      * Firefox 39 Beta 3 Testday
      *https://public.etherpad-mozilla.org/p/bangladesh.testday-05062015
      * 4 People Opted in to participate
 
-   * June 14 
+   * June 14, 2015
      * QA Community Call https://www.facebook.com/photo.php?fbid=10205847133689575&set=gm.800863370020898&type=1&theater
 
-   * June 19 
+   * June 19, 2015
      *  Firefox 39.0 Beta 7 Testday:
      *https://public.etherpad-mozilla.org/p/bangladesh.testday-190615
      * 14 People Opted in to participate
 
-   * June 22 
+   * June 22, 2015
      * QA Meeting https://www.facebook.com/photo.php?fbid=10206059753725982&set=gm.805353966238505&type=1&theater
 
-   * June 22 
+   * June 22, 2015
      * Online meeting https://www.facebook.com/photo.php?fbid=10205912574605557&set=a.1132325280384.20956.1594846151&type=1&theater
 
-   * June 24
+   * June 24, 2015
      * linux feature test OMTC feature testing on latest 40.0a2 https://docs.google.com/spreadsheets/d/1oe4RaC3lQv-IHpf8oioBV_fejDjOlFM4jfQqHRgPwgY/edit#gid=0
 
-   * June 26
+   * June 26, 2015
      * Firefox 39.0 RC TESTDAY
      * https://public.etherpad-mozilla.org/p/bangladesh.testday-260615
      * 13 People Opted in to participate
 
-   * June 26
+   * June 26, 2015
      * QA Community Call: https://public.etherpad-mozilla.org/p/bangladesh.qa-community-call
 
-   * July 01
+   * July 01, 2015
      * Bug Verification Day:https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-july
-   * July 8
+   * July 8, 2015
      * Bug Verification Day:https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-july
 
-   * July 10:
+   * July 10, 2015
      * Firefox 40.0 Beta 3 Testday
      * Test day:https://public.etherpad-mozilla.org/p/bangladesh.testday-100715
      * 14 People Opted in to participate
 
-   * July 24:
+   * July 24, 2015
      * Firefox 40.0 Beta 7 Testday
      * Testday: https://public.etherpad-mozilla.org/p/bangladesh.testday-240715
      * 15 People Opted in to participate
 
-   * July 30:
+   * July 30, 2015
      *  OMTC feature testing on 40 beta 8
      *https://public.etherpad-mozilla.org/p/OMTCCommunityTesting
      * 3 People Opted in to participate
 
-   * July 31:
+   * July 31, 2015
      * Firefox 41.0 Aurora (Developer Edition) Testday
      * Test Day:https://public.etherpad-mozilla.org/p/bangladesh.testday-310715
      * 15 People Opted in to participate
 
-   * August 1:
+   * August 1, 2015
      *Bug Verification Day
      *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-august
 
-   * August 11:
+   * August 11, 2015
      * Firefox for Android Testday
      * Test Day:https://public.etherpad-mozilla.org/p/bangladesh.firefox-for-android-testday
      * 9 People Opted in to participate
 
-   * August 21:
+   * August 21, 2015
      * Firefox 41.0 Beta 3 Testday
      * Test Day:https://public.etherpad-mozilla.org/p/bangladesh.testday-210815
      * 10 People Opted in to participate
 
-   * September 01:
+   * September 01, 2015
      *Bug Verification Day
      *https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-september
 
-   * September 04:
+   * September 04, 2015
      * Firefox 41.0 Beta 7 Testday
      * Test Day: https://public.etherpad-mozilla.org/p/bangladesh.testday-040915
      * 04 People Opted in to participate
 
-   * September 11:
+   * September 11, 2015
      * Firefox 42.0 Aurora (Developer Edition) Testday 
      *https://public.etherpad-mozilla.org/p/bangladesh.testday-110915
      * 11 People Opted in to participate
    
-   * October 02:
+   * October 02, 2015
      * Firefox 42 Beta 3 Testday
      *https://public.etherpad-mozilla.org/p/bangladesh.testday-021015
      * 15 People Opted in to participate
      * 26 bugs were verified, 7 bugs were triaged
 
-   * October 02:
+   * October 02, 2015
     * Firefox 42 Beta 3 Testday
     * https://old.etherpad-mozilla.org/testday-20151002
 
-   * October 07:
+   * October 07, 2015
      * Bug Verification Day
      * https://public.etherpad-mozilla.org/p/qa-bug-month-october
 
-   * October 14:
+   * October 14, 2015
      * Bug Verification Day
      * https://public.etherpad-mozilla.org/p/qa-bug-month-october
 
-   * October 16:
+   * October 16, 2015
     * Firefox 42.0 Beta 7 Testday
     * https://public.etherpad-mozilla.org/p/mozqabd-testday-16102015
 
-   * October 21:
+   * October 21, 2015
      * Bug Verification Day
      * https://public.etherpad-mozilla.org/p/qa-bug-month-october
 
-   * October 28:
+   * October 28, 2015
      * Bug Verification Day
      * https://public.etherpad-mozilla.org/p/qa-bug-month-october
 
-   * October 30:
+   * October 30, 2015
     * Firefox 43.0 Aurora (Developer Edition) Testday
     * https://public.etherpad-mozilla.org/p/mozqabd-testday-30102015
 
-    * November 04:
-     * Bug Verification Day
-     * https://public.etherpad-mozilla.org/p/qa-bug-month-november
+   * November 04, 2015
+    * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-november
 
+   * November 11, 2015
+    * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-november
 
-    * November 11:
-     * Bug Verification Day
-     * https://public.etherpad-mozilla.org/p/qa-bug-month-november
-
-
-   * November 13:
+   * November 13, 2015
     * Firefox 43 Beta 3 Testday
     * https://public.etherpad-mozilla.org/p/mozqabd-testday-13112015
 
 
+   * November 18, 2015
+    * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-november
 
-    * November 18:
-     * Bug Verification Day
-     * https://public.etherpad-mozilla.org/p/qa-bug-month-november
+   * November 25, 2015
+    * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-november
 
-    * November 25:
-     * Bug Verification Day
-     * https://public.etherpad-mozilla.org/p/qa-bug-month-november
-
-   * November 27:
+   * November 27, 2015
     * Firefox 43 Beta 7 Testday
     * https://public.etherpad-mozilla.org/p/mozqabd-testday-27112015
 
-   * December 02:
+   * December 02, 2015
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-december
 
-   * December 07:
+   * December 07, 2015
     * Bug Triage
     * https://public.etherpad-mozilla.org/p/qa-bug-triage-december
 
-   * December 09:
+   * December 09, 2015
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-december
 
-   * December 11:
+   * December 11, 2015
     * Firefox 44.0 Aurora (Developer Edition) Testday
     * https://public.etherpad-mozilla.org/p/mozqabd-testday-11122015
 
-   * December 14:
+   * December 14, 2015
     * Bug Triage
     * https://public.etherpad-mozilla.org/p/qa-bug-triage-december
 
-   * December 16:
+   * December 16, 2015
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-december
 
-   * December 21:
+   * December 21, 2015
     * Bug Triage
     * https://public.etherpad-mozilla.org/p/qa-bug-triage-december
 
-   * December 23:
+   * December 23, 2015
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-december
 
-   * December 28:
+   * December 28, 2015
     * Bug Triage
     * https://public.etherpad-mozilla.org/p/qa-bug-triage-december
 
-   * December 30:
+   * December 30, 2015
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-december
 
@@ -269,169 +266,167 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
 
                             =============== 2016 ===============
 
-   * January 06
+   * January 06, 2016
     * Bug Verification Day 
     * https://public.etherpad-mozilla.org/p/qa-bug-triage-january16
 
-   * January 08
+   * January 08, 2016
     * Firefox 44 Beta 7 Testday - Friday, January 08th, 2016
     * https://public.etherpad-mozilla.org/p/mozqabd.testday-20160108
 
-   * January 13
+   * January 13, 2016
     * Bug Verification Day 
     * https://public.etherpad-mozilla.org/p/qa-bug-triage-january16
 
-   * January 15
+   * January 15, 2016
     * Firefox 45.0 Developer Edition Testday - Friday, January 15th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-15012016
 
-   * January 20
+   * January 20, 2016
     * Bug Verification Day 
     * https://public.etherpad-mozilla.org/p/qa-bug-triage-january16
 
-   * January 22
+   * January 22, 2016
     * Firefox 45.0 Developer Edition Testday - Friday, January 22th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-22012016
 
-   * January 27
+   * January 27, 2016
     * Bug Verification Day 
     * https://public.etherpad-mozilla.org/p/qa-bug-triage-january16
 
-   * February 03:
+   * February 03, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-february16
 
-   * February 05
+   * February 05, 2016
     * Firefox 45 Beta 3 Testday - Friday, February 5th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160205
 
-   * February 10:
+   * February 10, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-february16
 
-   * February 17:
+   * February 17, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-february16
 
-   * February 19:
+   * February 19, 2016
     * Firefox 45 Beta 7 Testday - Friday, February 19th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.19022016
 
-   * February 24:
+   * February 24, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-february16
 
-   * March 02:
+   * March 02, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-march16
 
-   * March 04:
+   * March 04, 2016
     * Firefox 46.0 Developer Edition Testday - Friday, March 04th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-04032016
 
-   * March 09:
+   * March 09, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-march16
 
-   * March 16:
+   * March 16, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-march16
 
-   * March 18:
+   * March 18, 2016
     * Firefox 46 Beta 3 Testday - Friday, March 18th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-18032016
 
-   * March 23:
+   * March 23, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-march16
 
-   * March 25:
+   * March 25, 2016
     * Firefox 47.0a2 Developer Edition  Testday - Friday, March 25th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-25032016
 
-   * March 30:
+   * March 30, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-march16
 
-   * April 01:
+   * April 01, 2016
     * Firefox 46 Beta 7 Testday - Friday, April 1st, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160401
 
-   * April 06:
+   * April 06, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-april16
 
-   * April 13:
+   * April 13, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-april16
 
-   * April 15:
+   * April 15, 2016
     * Firefox 47.0 Developer Edition Testday - Friday, April 15th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160415
 
-   * April 20:
+   * April 20, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-april16
 
-   * April 22:
+   * April 22, 2016
     * Firefox 48 Nightly Testday - Friday, April 22th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-22042016
 
-   * April 27:
+   * April 27, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-april16
 
-
-   * May 04:
+   * May 04, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-may16
 
-   * May 06:
+   * May 06, 2016
     * Firefox 47 Beta 3 Testday - Friday, May 6th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160506
 
-   * May 11:
+   * May 11, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-may16
 
-
-   * May 18:
+   * May 18, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-may16
 
-   * May 20:
+   * May 20, 2016
     * Firefox 47 Beta 7 Testday, - Friday, May 20th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160520
 
-   * May 25:
+   * May 25, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-may16
 
 
-   * June 01:
+   * June 01, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-june16 
 
-   * June 03:
+   * June 03, 2016
     * Firefox 48.0 Aurora Testday, - Friday, June 3rd, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160603
 
-   * June 08:
+   * June 08, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-june16
 
-   * June 15:
+   * June 15, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-june16
 
-   * June 22:
+   * June 22, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-june16
 
-   * June 24:
+   * June 24, 2016
     * Firefox 48 Beta 3 Testday, - Friday, June 24th, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160624
 
-   * June 29:
+   * June 29, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-june16
