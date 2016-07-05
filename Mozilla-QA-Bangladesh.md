@@ -430,3 +430,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
    * June 29, 2016
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-june16
+
+* June 06, 2016
+    * Bug Verification Day
+    * https://public.etherpad-mozilla.org/p/qa-bug-month-july16
