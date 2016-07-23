@@ -447,6 +447,6 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-july16
 
-  * July 22, 2016
+   * July 22, 2016
     * Firefox 49 Aurora Testday - Friday, July 22nd, 2016
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160722
