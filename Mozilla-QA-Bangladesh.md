@@ -119,16 +119,21 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
      * Firefox 40.0 Beta 3 Testday
      * Test day:https://public.etherpad-mozilla.org/p/bangladesh.testday-100715
      * 14 People Opted in to participate
-  * July 15, 2015
+
+   * July 15, 2015
      * Bug Verification Day:https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-july
-  * July 22, 2015
+
+   * July 22, 2015
      * Bug Verification Day:https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-july
+
    * July 24, 2015
      * Firefox 40.0 Beta 7 Testday
      * Testday: https://public.etherpad-mozilla.org/p/bangladesh.testday-240715
      * 15 People Opted in to participate
-  * July 29, 2015
+
+   * July 29, 2015
      * Bug Verification Day:https://public.etherpad-mozilla.org/p/bangladesh.qa-bug-month-july
+
    * July 30, 2015
      *  OMTC feature testing on 40 beta 8
      *https://public.etherpad-mozilla.org/p/OMTCCommunityTesting
