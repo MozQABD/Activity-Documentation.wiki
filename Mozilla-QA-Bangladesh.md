@@ -190,9 +190,6 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
      * 15 People Opted in to participate
      * 26 bugs were verified, 7 bugs were triaged
 
-   * October 02, 2015
-    * Firefox 42 Beta 3 Testday
-    * https://old.etherpad-mozilla.org/testday-20151002
 
    * October 07, 2015
      * Bug Verification Day
