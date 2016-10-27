@@ -527,6 +527,6 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     * Bug Verification Day
     * https://public.etherpad-mozilla.org/p/qa-bug-month-semtember16
 
-   * September, 2016
+   * September 30, 2016
     * Firefox 50 Beta 3 Testday
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-20160930
