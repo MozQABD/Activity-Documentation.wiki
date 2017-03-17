@@ -634,7 +634,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     * https://public.etherpad-mozilla.org/p/qa-bug-month-January17
 
    * January 20, 2017
-    * Firefox 52.0a2 Aurora (Developer Edition) Testday
+    * Firefox 52.0a2 Aurora Testday
     * https://public.etherpad-mozilla.org/p/mozqabd.testday-20170120
 
    * January 25, 2017
@@ -648,7 +648,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     * https://public.etherpad-mozilla.org/p/qa-bug-month-February17
 
    * February 3, 2017
-    * Firefox 52 Beta 3 Testday - Friday, February 3rd, 2017
+    * Firefox 52 Beta 3 Testday 
     * https://public.etherpad-mozilla.org/p/testday-20170203.mozqabd
 
    * February 8, 2017
@@ -660,8 +660,8 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     * https://public.etherpad-mozilla.org/p/qa-bug-month-February17
 
    * February 17, 2017
-    * Firefox 52 Beta 7 Testday - Friday, February 17th, 2017
-    *https://public.etherpad-mozilla.org/p/testday-20170217.mozqabd
+    * Firefox 52 Beta 7 Testday
+    * https://public.etherpad-mozilla.org/p/testday-20170217.mozqabd
 
    * February 1, 2017
     * Bug Verification Day
@@ -681,7 +681,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
     * Firefox Testpilot Sprint @ BracU
 
    * March 26, 2017
-    * Firefox 53 Beta 3 Testday - Friday, March 17th, 2017
+    * Firefox 53 Beta 3 Testday
     * https://public.etherpad-mozilla.org/p/mozqabd.testday-20170317
 
 
