@@ -673,7 +673,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
 
 ### March , 2017
 
-   * march 3 
+   * March 3 
     * Firefox 53.0 Aurora Testday
     * https://public.etherpad-mozilla.org/p/bangladesh.testday-20170303
 
