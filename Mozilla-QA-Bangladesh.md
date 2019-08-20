@@ -24,7 +24,7 @@ The rise of Mozilla QA Bangladesh as an community started with QA Marathon Dhaka
          * 8 people Opted in to participate
          * 10 Bugs Triaged
 
-
+zSA
 
    * March 25, 2015
      * Bug Verification Day (Online)
